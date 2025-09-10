@@ -1,2 +1,2 @@
 # SEG2105
-N/A
+Project repository for all files related to our group project in SEG2105. 
